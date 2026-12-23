@@ -3,7 +3,7 @@ import Nav from "@/components/Nav";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "오늘 뭐 사지 · 목표 체중 식단",
+  title: "오늘 뭐 먹지 · 목표 체중 식단",
   description:
     "목표 체중에 맞는 한 주 식단을 만들고, 필요한 재료를 장보기 목록으로 정리합니다.",
 };
